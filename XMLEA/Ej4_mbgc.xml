@@ -1,0 +1,9 @@
+<!-- MBGC -->
+<facturaz>
+    <fecha>15/05/2024</fecha>
+    <cliente>
+        <nombre>Mónica García</nombre>
+        <id>CLT-023</id>
+    </cliente>
+    <total>125.00</total>
+</facturaz>

@@ -1,0 +1,10 @@
+<!-- ELEMENTOS XML -->
+<!-- MBGC -->
+<ListaInvitación>
+    <familia>
+        <tia>
+            <nombre>Joana</nombre>
+            <nombre>Esly</nombre>
+        </tia>
+    </familia>
+</ListaInvitación>

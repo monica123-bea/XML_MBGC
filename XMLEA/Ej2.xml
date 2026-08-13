@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- DECLARACION XML: Versión y Codificación -->
+<profesor>
+    <nombre>Andrea</nombre>
+    <apellidos>Llunch Cruz</apellidos>
+    <fecha-de-nacimiento>
+        <día>28</día>
+        <mes>2</mes>
+        <año>2030</año>
+    </fecha-de-nacimiento>
+</profesor> 

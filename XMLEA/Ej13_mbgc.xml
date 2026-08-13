@@ -1,0 +1,8 @@
+<!-- ESQUEMA XML PARA LIBRERIAS -->
+<!-- MBGC -->
+<categoría nombre="Tecnología">
+    <libro titulo="Learning Amazon Web Services"
+            autor="Mark Wilkins">
+            <precio>20 USD</precio>
+    </libro>
+</categoría>

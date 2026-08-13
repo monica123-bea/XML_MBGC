@@ -1,0 +1,11 @@
+<!-- MBGC -->
+<documento>
+    <encabezado>Guía de Instalación</encabezado>
+    <parrafo>Este es un párrafo de ejemplo que 
+    explica un paso del proceso.</parrafo>
+    <lista numedara="Si">
+        <item>Paso1: Conectar el equipo.</item>
+        <item>Paso2: Configurar la red.</item>
+        <item>Paso3: Verificar la conexión.</item>
+    </lista>
+</documento>

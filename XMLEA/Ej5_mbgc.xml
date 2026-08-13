@@ -1,0 +1,15 @@
+<!-- MBGC -->
+<producto>
+    <producto>
+        <id>23</id>
+        <marca>Nike</marca>
+        <categoria>Camisetas</categoria>
+        <precio>199.00</precio>
+    </producto>
+    <producto>
+        <id>23</id>
+        <marca>Adidas</marca>
+        <categoria>Sudaderas</categoria>
+        <precio>299.00</precio>
+    </producto>
+</producto>
